@@ -1,14 +1,14 @@
 {
-    "versionCode": 162,
-    "minVersionCode": 162,
-    "versionName": "1.0.0-rc62",
-    "releaseNotes": "Sistem bakımı",
-    "apkUrlArm64": "https://github.com/nexora-ott-team/nexxora-app/releases/download/v1.0.0-rc62/nexxora-v1.0.0-rc62-arm64.apk",
-    "apkUrlArmv7": "https://github.com/nexora-ott-team/nexxora-app/releases/download/v1.0.0-rc62/nexxora-v1.0.0-rc62-armv7.apk",
-    "apkUrl": "https://github.com/nexora-ott-team/nexxora-app/releases/tag/v1.0.0-rc62",
-    "desktopVersionCode": 13,
-    "desktopMinVersionCode": 13,
-    "desktopVersionName": "1.0.12",
-    "desktopReleaseNotes": "Hızlı açılış, otomatik EPG, TMDB bilgisi, dizi gruplama ve içerik detay kartı.",
-    "desktopDownloadUrl": "https://github.com/nexora-ott-team/nexxora-app/releases/download/desktop-v1.0.12/Cillopflix-1.0.12.exe"
+    "versionCode":  162,
+    "minVersionCode":  162,
+    "versionName":  "1.0.0-rc62",
+    "releaseNotes":  "Sistem bakımı",
+    "apkUrlArm64":  "https://github.com/nexora-ott-team/nexxora-app/releases/download/v1.0.0-rc62/nexxora-v1.0.0-rc62-arm64.apk",
+    "apkUrlArmv7":  "https://github.com/nexora-ott-team/nexxora-app/releases/download/v1.0.0-rc62/nexxora-v1.0.0-rc62-armv7.apk",
+    "apkUrl":  "https://github.com/nexora-ott-team/nexxora-app/releases/tag/v1.0.0-rc62",
+    "desktopVersionCode":  1000,
+    "desktopMinVersionCode":  1000,
+    "desktopVersionName":  "Yayından Kaldırıldı",
+    "desktopReleaseNotes":  "Masaüstü uygulaması yayından kaldırılmıştır. Lütfen Android TV, Amazon Fire TV veya Müşteri Paneli üzerinden devam edin.",
+    "desktopDownloadUrl":  "https://indir.kplaypanel.win/"
 }
